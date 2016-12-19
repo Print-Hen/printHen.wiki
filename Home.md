@@ -10,11 +10,11 @@ Printhen is targeted towards startups that use shared office spaces. Just assume
 
 Printhen solves this problem. The system admin(or any guy with basic knowledge like accessing a webpage) needs to setup printhen once and then any number of users may send mail to a specified email ID(configured beforehand), in natural language, and printhen will print it for you. You dont even need to be in the network or even in the premises where the printer is located. You can just mail it from your home and then take the printouts when u find time to access the printer.
 
-* [Hardware](Print-Hen/print-hen/wiki/hardware)
-* [Software](Print-Hen/print-hen/wiki/software)
-* [Setup](Print-Hen/print-hen/wiki/setup)
-* [Examples](Print-Hen/print-hen/wiki/examples)
-* [Contributions](Print-Hen/print-hen/wiki/contributions)
+* [Hardware](hardware)
+* [Software](software)
+* [Setup](setup)
+* [Examples](examples)
+* [Contributions](contributions)
 
 
  
