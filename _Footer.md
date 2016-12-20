@@ -1,0 +1,1 @@
+(C) printhen. Printhen is given under the Lesser GNU General Public License.
