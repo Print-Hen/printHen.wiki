@@ -1,6 +1,6 @@
 # Technical Specifications
 
-This page discusses about the technical aspects of printhen. If you are not a contributing developer or a techie just trying to hack into printhen, this is not a page for you. If you just want to setup printhen, please refer [Setting up Printhen](settings)
+This page discusses about the technical aspects of printhen. If you are not a contributing developer or a techie just trying to hack into printhen, this is not a page for you. If you just want to setup printhen, please refer [Setting up Printhen](setup)
 
 ##Architecture
 
