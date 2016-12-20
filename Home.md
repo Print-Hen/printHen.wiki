@@ -15,6 +15,7 @@ Printhen solves this problem. The system admin(or any guy with basic knowledge l
 * [Setup](setup)
 * [Examples](examples)
 * [Contributions](contributions)
+* [Technical Specifications](tech)
 
 
  
