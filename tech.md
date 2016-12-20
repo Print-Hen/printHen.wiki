@@ -43,4 +43,7 @@ There are quite a few design decisions made beforehand for various reasons. In t
  one thing needed to be considered is how thick the Pi can be? We run [Gunicorn](http://gunicorn.org/) in the pi for serving setup pages. We use OpenOffice packages to help [unoconv](https://linux.die.net/man/1/unoconv) to convert the docs to pdf in order to print. These are extra burden for Pi. But we didn't have an option. If anyone has an alternatives for this kindly raise an issue.
 
 
+* The multiple page ranges is something that's been bothering me ever since I started working on this project. Well in Pycups if you want to give multiple page ranges, you just give options as  3-4,5-6,7,10 etc. thats quite easy. But that is not as easy as it sounds to parse that much of an ambiguous sentence in NLP. People speak crazily. There could be a million ways to say `print me from page 3 to 4 and 5 to 6 and also page 7 and 10`. I really couldn't think of a way to create templates for it and train it. To all the future contributors, if you could find a way to do it, kindly raise an issue.
+
+
 
