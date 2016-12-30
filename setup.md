@@ -50,3 +50,23 @@ check [here](https://support.google.com/accounts/answer/6010255) to enable "Less
 Thats it!
 
 your printHen installation is ready to serve! test by sending a test mail.  
+
+
+##Troubleshooting
+
+If you have trouble installing printhen kindly do the following
+
+* Check the integrity of the image by checking the MD5 checksum
+* Check if Gunicorn and celeryd are running. 
+    SSH into pi 
+   'ssh pi@printhen.local'
+    Just give
+   ` restart-printhen`
+
+* try to check the celery logs if there is any exception.
+  SSH into pi
+  `ssh pi@printhen.local`
+   just give
+   `show_celery_log`
+
+* If nothing works, raise an issue in [issue tracker](https://github.com/Print-Hen/print-hen/issues) or mail to raghuram8892@gmail.com
