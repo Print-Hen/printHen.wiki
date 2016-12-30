@@ -59,7 +59,7 @@ If you have trouble installing printhen kindly do the following
 * Check the integrity of the image by checking the MD5 checksum
 * Check if Gunicorn and celeryd are running. 
     SSH into pi 
-   'ssh pi@printhen.local'
+   `ssh pi@printhen.local`
     Just give
    ` restart-printhen`
 
