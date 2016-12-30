@@ -1,13 +1,13 @@
 # Technical Specifications
 
-This page discusses about the technical aspects of printhen. If you are not a contributing developer or not a techie just trying to hack into printhen, this is not a page for you. If you just want to setup printhen, please refer [Setting up Printhen](setup)
+This page discusses about the technical aspects of printHen. If you are not a contributing developer or not a techie just trying to hack into printHen, this is not a page for you. If you just want to setup printHen, please refer [Setting up PrintHen](setup)
 
 ##Architecture
 
 
 <ARCHITECTURE DIAGRAM COMING SOON>
 
-Basically, printhen consists of three main components
+Basically, printHen consists of three main components
 
 * The Main App
 * Tasks
@@ -17,10 +17,10 @@ Basically, printhen consists of three main components
 "The Main App" which is a Django app runs the "Celery" tasks within itself. The celery task runs every 10 second checking for new mail from the configured mailID. If there is a mail, it sends the body to `printhen_wit.py` and it uses the Wit API to parse the content and sends a Dict with values back. Those values are then passed back to [Pycups](https://pypi.python.org/pypi/pycups) and sent to the printer for printing.
 
 ##Tasks
-Other than the main `CheckForMail()` task, which runs every 10 seconds, there are other tasks for the printer maintenance and other reporting stuffs. If you want to add any feature to printhen, Tasks are where you will be concentrating on.
+Other than the main `CheckForMail()` task, which runs every 10 seconds, there are other tasks for the printer maintenance and other reporting stuffs. If you want to add any feature to printHen, Tasks are where you will be concentrating on.
 
 #NLP module
-Printhen uses [Wit.ai](wit.ai) for its NLP needs. The single file `printhen_wit.py` is all you need for doing the NLP work. We have a dedicated Wit.ai app which is developed and trained for NL Processing. You can either use the default wit.ai app and use printhen or use your own wit.ai app to explore. If you are testing and hacking around kindly change the access token in `printhen_wit.py`. 
+PrintHen uses [Wit.ai](wit.ai) for its NLP needs. The single file `printhen_wit.py` is all you need for doing the NLP work. We have a dedicated Wit.ai app which is developed and trained for NL Processing. You can either use the default wit.ai app and use printHen or use your own wit.ai app to explore. If you are testing and hacking around kindly change the access token in `printhen_wit.py`. 
 
 **Note: This is a production level trained app and it took us hours to train this for proper execution. Since the code is open there is no way to hide this token. So kindly don't misuse it.** 
 
