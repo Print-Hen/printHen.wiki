@@ -23,7 +23,7 @@ Once the images are installed you should be able to SSH into the Pi. Make sure y
 
 `ssh pi@printhen.local`
 
-the password for it is ** raspberry
+the password for it is **raspberry**
 
 ##Setting up printhen
 
