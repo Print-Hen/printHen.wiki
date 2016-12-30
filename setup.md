@@ -19,8 +19,34 @@ Please check the Raspberry Pi documentation for installing the images.
 * [Linux ](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md) 
 * [Windows ](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
 
-Once the images are installed you should be able to SSH into the Pi.
-for Raspberry Pi 3 you can simply do
-`ssh pi@raspberrypi.local`
+Once the images are installed you should be able to SSH into the Pi. Make sure your configuring PC, Rasberry Pi and the printer are in same network.
 
-for Raspberry Pi 2 you need to log into your router and find out the IP
+`ssh pi@printhen.local`
+
+the password for it is ** raspberry
+
+##Setting up printhen
+
+from your PC, go to [http://printhen.local:8001](http://printhen.local:8001)
+Once you go there setup the following details
+
+* username - The username of the email Id that is going to serve the printing needs. (use username@domainname.com notation)
+* password - The password
+
+* IMAP hostname - your IMAP hostname for reading mails(eg. imap.gmail.com)
+* SMTP hostname - your SMTP hostname for sending mails(eg. smtp.gmail.com)
+
+```diff
+- Note : if you are using gmail account as your serving account then you need to enable IMAP.
+```
+ Check [here](https://support.google.com/mail/answer/7126229?visit_id=1-636186922207140473-4045883180&rd=1) to enable IMAP.
+
+```diff
+- Note : Also to enable IMAP access via code, you need to enable "Less secured app access" 
+```
+check [here](https://support.google.com/accounts/answer/6010255) to enable "Less secured app access"
+
+
+Thats it!
+
+your printHen installation is ready to serve! test by sending a test mail.  
