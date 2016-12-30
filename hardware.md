@@ -1,13 +1,13 @@
 # Hardware
 
-Printhen needs only two hardware. 
+PrintHen needs only two hardware. 
 
 * A raspberry Pi
 * A printer
 
 ## Raspberry Pi
 
-Raspberry Pi 3 is recommended as it is the device used to develop and test. Although printhen works on Pi 2 it is not tested yet. 
+Raspberry Pi 3 is recommended as it is the device used to develop and test. Although printHen works on Pi 2 it is not tested yet. 
 
 
 ## Printer
