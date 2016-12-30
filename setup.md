@@ -39,12 +39,12 @@ Once you go there setup the following details
 ```diff
 - Note : if you are using gmail account as your serving account then you need to enable IMAP.
 ```
- Check [here](https://support.google.com/mail/answer/7126229?visit_id=1-636186922207140473-4045883180&rd=1) to enable IMAP.
+ Check [here](https://support.google.com/mail/answer/7126229?visit_id=1-636186922207140473-4045883180&rd=1) to know how to enable IMAP.
 
 ```diff
 - Note : Also to enable IMAP access via code, you need to enable "Less secured app access" 
 ```
-check [here](https://support.google.com/accounts/answer/6010255) to enable "Less secured app access"
+check [here](https://support.google.com/accounts/answer/6010255) to know how to enable "Less secured app access"
 
 
 Thats it!
