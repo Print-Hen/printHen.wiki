@@ -27,7 +27,7 @@ try different combinations and try to break the system so that we can make it mo
 ##Dont's
 here are a few don'ts. These scenarios are not supported by the system.
 
-* page ranges like 3-4 or 5-6 are not supported as "hyphen" is parsed as negative number by wit.ai. (there is a way to work around this(regex ofcourse).still working on it)
+* ~~page ranges like 3-4 or 5-6 are not supported as "hyphen" is parsed as negative number by wit.ai. (there is a way to work around this(regex ofcourse).still working on it)~~ This has been fixed. Now you can give ranges using hyphen
 
 * printHen don't support multiple page ranges. So if u want to print from page 5 to 10 and then the same doc from page 15 to 20 you need to send two mails. This may not be a good solution but it is a design decision taken to reduce complexity. For more info check [design decisions](tech#design-decisions)
 
