@@ -1,4 +1,7 @@
-Welcome to the printHen wiki!
+Welcome to the printHen wiki! Printhen is an initiative by Sandeep Mederametla and Raghuram Iyer "Ragzzy-R" funded by [Putpeace](http://putpeace.com). 
+
+For technical queries contact raghuram8892@gmail.com
+For Business queries contact deepu730@gmail.com
 
 # what is PrintHen?
 PrintHen is a community driven solution for shared printing needs for startups with shared office space. The idea is simple. Print documents via your office email. It comes with out of the box setup tools. it uses NLP features of [wit.ai](wit.ai) that enables us to send mails in natural language.
